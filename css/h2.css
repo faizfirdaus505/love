@@ -1,0 +1,454 @@
+body {
+    background-color: rgb(255, 201, 201);
+    width: 100%;
+    margin: 0;
+}
+
+.navi{
+    position: fixed;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    top: 20px;
+    gap: 10px;
+    box-sizing: border-box;
+    padding: 0 20px;
+    background-color: s;
+       z-index: 1000;
+}
+
+.navi a {
+    text-decoration: none;
+    width: 100PX;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 43, 70);
+    background-color: rgba(255, 72, 72, 0.61);
+    border-radius: 20px;
+    padding: 5px;
+ 
+}
+
+.inti .love {
+    opacity: 1;
+    transform: translateY(100px);
+
+    animation: munculDariKiri 1s ease-out forwards;
+}
+
+.inti {
+    opacity: 0;
+    transform: translateY(100px);
+
+    animation: munculDariKiri 1.5s ease-out forwards;
+}
+
+@keyframes munculDariKiri {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.content {
+    height: 90vh;
+    background-image: linear-gradient(rgb(255, 201, 201)20%, rgb(139, 216, 255));
+}
+
+.profile {
+    width: 220px;
+    height: 220px;
+    display: flex;
+    margin: 190px auto;
+    border-radius: 50%;
+    background-image: url(../img/nov.jpeg);
+    background-size: cover;
+    background-position: -90px 10px;
+}
+
+.content p {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: -200px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: 80%;
+    padding: 20px;
+}
+
+@font-face {
+    font-family: 'balqisregular';
+    src: url('balqis.regular-webfont.woff2') format('woff2'),
+         url('balqis.regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+.content h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 175%;
+    margin-top: -40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.love{
+    position: absolute;
+    font-size: 70px;
+    filter: drop-shadow(1px 1px 20px rgb(255, 4, 4));
+}
+
+.kiri{
+    left:11%;
+    top:20px;
+    
+}
+
+.kanan{
+    right:16%;
+    top:140px;
+}
+
+.mid {
+    height: 90vh;
+    background-color: rgb(139, 216, 255);
+    
+}
+
+.content h2 {
+    margin-top: 60px;
+    margin-left: 8%;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.content h3 {
+    width: 75%;
+    margin-left: 10%;
+    margin-top: -10px;
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.contain {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    background-color: rgb(139, 216, 255);
+    padding-top: 100px;
+    padding-bottom: 40px;
+    overflow: hidden;
+}
+.odo{
+    width: 80%;
+    padding-top: 100px;
+    padding-bottom: 40px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    
+}
+.contain h2 {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 300%;
+    margin-bottom: -70px;
+}
+
+.contain h4 {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 100%;
+    margin-bottom: -20px;
+}
+
+.galery {
+    width: 200px;
+}
+
+.contain img {
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 0px 100px rgb(255, 48, 48);
+}
+
+#foto {
+    scroll-margin-top: 150px;
+}
+
+.galery p {
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(46, 12, 75);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.love2{
+    position: absolute;
+    font-size: 50px;
+}
+
+.kiri2{
+    left:75%;
+    top: 1100px;
+    
+}
+
+.kanan2{
+    right:75%;
+    top:1130px;
+}
+
+/* ============================= */
+/* TIMELINE */
+/* ============================= */
+
+.timeline{
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+.timeline-title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 80px;
+    color: brown;
+}
+
+/* ============================= */
+
+.event{
+    display: grid;
+    grid-template-columns: 1fr 80px 1fr;
+    align-items: center;
+}
+
+/* ============================= */
+/* TEXT */
+/* ============================= */
+
+.left,
+.right{
+    padding: 25px;
+}
+
+.left{
+    text-align: right;
+}
+
+.right{
+    text-align: left;
+}
+
+.left h3,
+.right h3{
+    font-size: 28px;
+    color: brown;
+    margin-bottom: 10px;
+}
+
+.left h4,
+.right h4{
+    color: rgb(110,110,110);
+    margin-bottom: 10px;
+}
+
+.left p,
+.right p{
+    color: rgb(70,70,70);
+    line-height: 1.6;
+}
+
+/* ============================= */
+/* GARIS */
+/* ============================= */
+
+.center{
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.dot{
+    width: 28px;
+    height: 28px;
+
+    border-radius: 50%;
+    background: white;
+
+    border: 5px solid rgb(255,120,120);
+
+    z-index: 2;
+}
+
+/* Garis ke bawah */
+
+.center::after{
+
+    content: "";
+
+    position: absolute;
+
+    width: 6px;
+
+    top: 28px;
+    bottom: -80px;
+
+    background: white;
+}
+
+/* Menghilangkan garis terakhir */
+
+.event:last-child .center::after{
+    display: none;
+}
+
+/* ============================= */
+/* CARD */
+/* ============================= */
+
+.left,
+.right{
+
+    background: rgba(255,255,255,.35);
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+    backdrop-filter: blur(10px);
+}
+
+/* ============================= */
+/* HOVER */
+/* ============================= */
+
+.left:hover,
+.right:hover{
+
+    transform: scale(1.02);
+
+    transition: .3s;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media(max-width:768px){
+
+    .event{
+
+        grid-template-columns:60px 1fr;
+
+    }
+
+    .left,
+    .right{
+
+        grid-column:2;
+
+        text-align:left;
+
+        margin-bottom:70px;
+    }
+
+    .center{
+
+        grid-column:1;
+        grid-row:1;
+    }
+
+}
+
+/* .timeline {
+    background-color: rgb(139, 216, 255);
+    display: grid;
+    grid-template-areas: "isi1 garis isi2";
+    grid-template-columns: 2fr 0.5fr 2fr;
+}
+
+.garis {
+    display: block;
+    padding: 20px;
+    grid-area: garis;
+}
+
+.timeline h2 {
+    justify-content: center;
+    text-align: center;
+    margin: 100px auto;
+}
+
+.dot {
+    background-color: aliceblue;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.line {
+    width: 10px;
+    height: 200px;
+    background-color: aliceblue;
+    margin: auto;
+}
+
+.isi1{
+    grid-area: isi1;
+    margin-top: 200px;
+    padding-left: 20px;
+    display: block;
+}
+
+.isi2{
+    grid-area: isi2;
+    margin-top: 500px;
+    padding-right: 20px;
+}
+
+.tul1 {
+    padding-bottom: 350px;
+}
+
+.tul1 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.tul2 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.tul1 h4 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.tul2 h4 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+} */

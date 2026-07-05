@@ -1,0 +1,464 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: rgb(255, 201, 201);
+    width: 100%;
+    margin: 0;
+}
+
+.navi{
+    position: fixed;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    top: 20px;
+    gap: 10px;
+    box-sizing: border-box;
+    padding: 0 20px;
+    background-color: s;
+       z-index: 1000;
+}
+
+.navi a {
+    text-decoration: none;
+    width: 100PX;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 43, 70);
+    background-color: rgba(255, 72, 72, 0.61);
+    border-radius: 20px;
+    padding: 5px;
+ 
+}
+
+.inti .love {
+    opacity: 1;
+    transform: translateY(100px);
+
+    animation: munculDariKiri 1s ease-out forwards;
+}
+
+.inti {
+    opacity: 0;
+    transform: translateY(100px);
+
+    animation: munculDariKiri 1.5s ease-out forwards;
+}
+
+@keyframes munculDariKiri {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.content {
+    height: 90vh;
+    background-image: linear-gradient(rgb(255, 201, 201)20%, rgb(139, 216, 255));
+}
+
+.profile {
+    width: 220px;
+    height: 220px;
+    display: flex;
+    margin: 190px auto;
+    border-radius: 50%;
+    background-image: url(../img/nov.jpeg);
+    background-size: cover;
+    background-position: -90px 10px;
+}
+
+.content p {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: -200px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: 80%;
+    padding: 20px;
+}
+
+@font-face {
+    font-family: 'balqisregular';
+    src: url('balqis.regular-webfont.woff2') format('woff2'),
+         url('balqis.regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+.content h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 175%;
+    margin-top: -40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.love{
+    position: absolute;
+    font-size: 70px;
+    filter: drop-shadow(1px 1px 20px rgb(255, 4, 4));
+}
+
+.kiri{
+    left:11%;
+    top:20px;
+    
+}
+
+.kanan{
+    right:16%;
+    top:140px;
+}
+
+.mid {
+    height: 90vh;
+    background-color: rgb(139, 216, 255);
+    
+}
+
+.content h2 {
+    margin-top: 60px;
+    margin-left: 8%;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.content h3 {
+    width: 75%;
+    margin-left: 10%;
+    margin-top: -10px;
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.contain {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    background-color: rgb(139, 216, 255);
+    padding-top: 100px;
+    padding-bottom: 40px;
+    overflow: hidden;
+}
+.odo{
+    width: 80%;
+    padding-top: 100px;
+    padding-bottom: 40px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    
+}
+.contain h2 {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 300%;
+    margin-bottom: -70px;
+}
+
+.contain h4 {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 100%;
+    margin-bottom: -20px;
+}
+
+.galery {
+    width: 200px;
+}
+
+.contain img {
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 0px 100px rgb(255, 48, 48);
+}
+
+#foto {
+    scroll-margin-top: 150px;
+}
+
+.galery p {
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(46, 12, 75);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.love2{
+    position: absolute;
+    font-size: 50px;
+}
+
+.kir2{
+    left:75%;
+    top: 1100px;
+    
+}
+
+.kanan2{
+    right:75%;
+    top:1130px;
+}
+
+.timeline {
+    background-color: rgb(139, 216, 255);
+    display: grid;
+    grid-template-areas: "judul judul judul"
+    "isi1 garis isi2";
+    grid-template-columns: 1fr 100px 1fr;
+}
+
+.garis {
+    display: block;
+    padding: 20px;
+    grid-area: garis;
+}
+
+.judul-time {
+    grid-area: judul;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.judul-time h2 {
+    justify-content: center;
+    text-align: center;
+    margin: 100px auto;
+}
+
+.dot {
+    background-color: aliceblue;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.line {
+    width: 10px;
+    height: 200px;
+    background-color: aliceblue;
+    margin: auto;
+}
+
+.isi1{
+    grid-area: isi1;
+    padding-left: 10px;
+    display: block;
+}
+
+.isi2{
+    grid-area: isi2;
+    padding-right: 10px;
+    display: block;
+}
+
+.tul1,
+.tul2{
+    height: 460px;      /* tinggi card tetap */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* mulai dari atas */
+    padding: 20px;
+}
+
+.tul2:first-child{
+    margin-top: 250px;
+}
+
+.tul1 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.tul2 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.tul1 h4 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-style: italic;
+    margin-top: -10px;
+    font-size: 80%;
+}
+
+.tul2 h4 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-style: italic;
+    margin-top: -10px;
+    font-size: 80%;
+}
+
+.countdown-section{
+    width: 100%;
+    padding: 80px auto;
+    text-align: center;
+    background-color: rgb(139, 216, 255);
+    margin-top: -200px;
+    padding-bottom: 300px;
+}
+
+.countdown-title{
+    font-size: clamp(32px,5vw,55px);
+    color: #cb2668;
+    margin-bottom: 15px;
+}
+
+.countdown-subtitle{
+    font-size: clamp(16px,2vw,22px);
+    color: #33081b;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+
+.countdown{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(8px, 2vw, 35px);
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+.box{
+    text-align: center;
+}
+
+.number{
+
+    position: relative;
+
+    width: clamp(60px, 18vw, 120px);
+    height: clamp(75px, 20vw, 140px);
+
+    background: #ff6fa8;
+    color: white;
+
+    border-radius: clamp(8px, 2vw, 15px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: clamp(32px, 8vw, 75px);
+    font-weight: bold;
+
+    box-shadow: 0 12px 25px rgba(255,105,180,.35);
+
+    overflow: hidden;
+}
+
+/* Garis tengah */
+
+.number::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: rgba(0,0,0,.25);
+    top: 50%;
+}
+
+/* Engsel kiri */
+
+.number::after{
+    content: "";
+    position: absolute;
+
+    width: clamp(5px,1vw,10px);
+    height: clamp(14px,3vw,28px);
+
+    background:#ff4f95;
+
+    left: calc(clamp(5px,1vw,10px) / -2);
+    top:50%;
+    transform:translateY(-50%);
+
+    border-radius:5px;
+}
+
+/* Engsel kanan */
+
+.number{
+    position: relative;
+}
+
+.number::marker{
+    display:none;
+}
+
+.box span{
+
+    display:block;
+
+    margin-top:12px;
+
+    font-size:clamp(12px,2vw,22px);
+
+    color:#c63f79;
+
+    font-weight:bold;
+}
+
+#count {
+    scroll-margin-top: 150px;
+}
+
+
+.akhir {
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.quote {
+    height: 170vh;
+    background-image: linear-gradient(rgb(139, 216, 255),rgb(2, 33, 70));
+}
+
+.akhir h3 {
+    text-align: center;
+    font-size: 150%;
+    color: rgb(244, 244, 227);
+    padding-top: 300px;
+}
+
+.akhir p {
+    text-align: justify;
+    font-size: 100%;
+    color: rgb(244, 244, 227);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 25px;
+}
